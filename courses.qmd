@@ -1,0 +1,7 @@
+---
+title: "Courses"
+format: html
+---
+
+Here are some courses I have taken at UBC:
+* [STAT545A/B](https://ubc-stat.github.io/stat545/)

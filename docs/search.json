@@ -2,8 +2,36 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "gracesmgould.github.io",
+    "title": "Grace Gould",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Graduate Student in Master of Applied Science in Mechanical Engineering"
+  },
+  {
+    "objectID": "index.html#current-position",
+    "href": "index.html#current-position",
+    "title": "Grace Gould",
+    "section": "",
+    "text": "Graduate Student in Master of Applied Science in Mechanical Engineering"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Grace Gould",
+    "section": "Education",
+    "text": "Education\n\nBASc, 2025"
+  },
+  {
+    "objectID": "index.html#awards",
+    "href": "index.html#awards",
+    "title": "Grace Gould",
+    "section": "Awards",
+    "text": "Awards"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Here are some courses I have taken at UBC: * STAT545A/B"
   }
 ]

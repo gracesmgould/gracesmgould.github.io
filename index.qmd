@@ -1,11 +1,21 @@
 ---
-title: "gracesmgould.github.io"
+title: "Grace Gould"
+about:
+  template: jolla
+  image: images/GraceGouldHeadshot.png
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/<gracesmgould>
 ---
 
-This is a Quarto website.
+## Current Position
+Graduate Student in Master of Applied Science in Mechanical Engineering
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+## Education 
+* BASc, 2025
 
-```{r}
-1 + 1
-```
+## Awards 
+
+
+

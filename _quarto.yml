@@ -3,11 +3,15 @@ project:
   output-dir: docs
 
 website:
-  title: "Grace Gould Professional Website"
+  title: "Welcome!"
   navbar:
     left:
       - href: index.qmd
         text: Home
+      - courses.qmd
+      - additionalpages/hobbies.qmd
+      - text: My Hobbies #changing the title name on navigation bar
+      
 
 format:
   html:
