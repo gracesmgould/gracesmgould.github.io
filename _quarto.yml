@@ -5,13 +5,25 @@ project:
 website:
   title: "Welcome!"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - courses.qmd
-      - additionalpages/hobbies.qmd
-      - text: My Hobbies #changing the title name on navigation bar
+      - sidebar:hobbies
       
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - additionalpages/crocheting.qmd
+        - additionalpages/foresttime.qmd
+
 
 format:
   html:

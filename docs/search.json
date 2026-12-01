@@ -28,10 +28,30 @@
     "text": "Awards"
   },
   {
+    "objectID": "additionalpages/foresttime.html",
+    "href": "additionalpages/foresttime.html",
+    "title": "foresttime",
+    "section": "",
+    "text": "This is my Forest Time page",
+    "crumbs": [
+      "foresttime"
+    ]
+  },
+  {
+    "objectID": "additionalpages/crocheting.html",
+    "href": "additionalpages/crocheting.html",
+    "title": "crocheting",
+    "section": "",
+    "text": "This is my crocheting page",
+    "crumbs": [
+      "crocheting"
+    ]
+  },
+  {
     "objectID": "courses.html",
     "href": "courses.html",
     "title": "Courses",
     "section": "",
-    "text": "Here are some courses I have taken at UBC: * STAT545A/B"
+    "text": "Here are some courses I have taken at UBC:\n\nSTAT545A/B"
   }
 ]
