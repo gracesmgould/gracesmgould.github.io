@@ -1,0 +1,16 @@
+---
+title: "Biomimetic Breast Pump"
+description: "From September 2024 to April 2025. My capstone team and I developed and prototyped a biomimetic breast pump. I was the project coordinator and completed the following to the best of my abilites:"
+format: html
+---
+
+* Completed detailed documentation of project scoping, background, market research, and project requirements 
+* Constructed iterative prototypes of Milk Expresser Design in SolidWorks  
+* Collaborated with team to design and construct required circuitry 
+* Communicated and worked directly with industry client to execute alpha prototype 
+
+::: {.callout-note title="Note"}
+
+Due to a NDA, project details have been protected.
+
+:::

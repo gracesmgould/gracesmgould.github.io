@@ -12,13 +12,9 @@ about:
       href: https://www.linkedin.com/in/gracegouldubc/
 ---
 
-## Current Position
-Graduate Student in Master of Applied Science in Mechanical Engineering
-
 ## Education 
-* BASc, 2025
-
-## Awards 
-
-
-
+|Degree|Dates|
+|:--------:|:--------:|
+| Master of Applied Science in Mechanical Engineering  | September 2026 - Present |
+| Bachelor of Applied Science in Biomedical Engineering  | September 2019 - April 2025 |
+| Certificate in Health Care Assistant  | September 2018 - March 2019  |

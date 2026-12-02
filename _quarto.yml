@@ -4,6 +4,8 @@ project:
 
 website:
   title: "Welcome!"
+  image: mushroom_favicon.png
+  favicon: images/mushroom_favicon.png
   navbar:
     background: primary
     search: true
@@ -11,9 +13,11 @@ website:
       - href: index.qmd
         text: " "
         icon: house-door-fill
+      - href: projects.qmd
+        text: Projects
       - courses.qmd
       - sidebar:hobbies
-      
+    
   sidebar:
     - id: hobbies
       title: "Hobbies"
@@ -28,7 +32,7 @@ website:
 format:
   html:
     theme:
-      - cosmo
+      - pulse
       - brand
     css: styles.css
     toc: true

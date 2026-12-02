@@ -1,6 +1,6 @@
 ---
-title: "crocheting"
+title: "Crocheting"
 format: html
 ---
 
-This is my crocheting page
+This is my crocheting page!

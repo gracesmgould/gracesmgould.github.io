@@ -1,0 +1,6 @@
+---
+title: "Master's Thesis Project"
+description: "My master's thesis will involve investigating the mechanical properties of lactating breast tissue, which currently has major gaps in literature. We will use a suction-based method and finite element modelling in order to estimate the mechanical properties."
+format: html
+---
+

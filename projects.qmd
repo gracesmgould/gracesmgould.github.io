@@ -1,0 +1,9 @@
+---
+title: "Projects"
+format: html
+listing:
+  contents: projectpages
+  type: grid
+---
+  
+  

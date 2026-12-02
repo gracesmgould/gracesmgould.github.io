@@ -1,51 +1,17 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Grace Gould",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "Graduate Student in Master of Applied Science in Mechanical Engineering"
+    "text": "Biomimetic Breast Pump\n\n\nFrom September 2024 to April 2025. My capstone team and I developed and prototyped a biomimetic breast pump. I was the project coordinator and completed the following to the…\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMaster’s Thesis Project\n\n\nMy master’s thesis will involve investigating the mechanical properties of lactating breast tissue, which currently has major gaps in literature. We will use a suction-based…\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "index.html#current-position",
-    "href": "index.html#current-position",
-    "title": "Grace Gould",
+    "objectID": "projectpages/capstone.html",
+    "href": "projectpages/capstone.html",
+    "title": "Biomimetic Breast Pump",
     "section": "",
-    "text": "Graduate Student in Master of Applied Science in Mechanical Engineering"
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Grace Gould",
-    "section": "Education",
-    "text": "Education\n\nBASc, 2025"
-  },
-  {
-    "objectID": "index.html#awards",
-    "href": "index.html#awards",
-    "title": "Grace Gould",
-    "section": "Awards",
-    "text": "Awards"
-  },
-  {
-    "objectID": "additionalpages/foresttime.html",
-    "href": "additionalpages/foresttime.html",
-    "title": "foresttime",
-    "section": "",
-    "text": "This is my Forest Time page",
-    "crumbs": [
-      "foresttime"
-    ]
-  },
-  {
-    "objectID": "additionalpages/crocheting.html",
-    "href": "additionalpages/crocheting.html",
-    "title": "crocheting",
-    "section": "",
-    "text": "This is my crocheting page",
-    "crumbs": [
-      "crocheting"
-    ]
+    "text": "Completed detailed documentation of project scoping, background, market research, and project requirements\nConstructed iterative prototypes of Milk Expresser Design in SolidWorks\n\nCollaborated with team to design and construct required circuitry\nCommunicated and worked directly with industry client to execute alpha prototype\n\n\n\n\n\n\n\nNoteNote\n\n\n\nDue to a NDA, project details have been protected."
   },
   {
     "objectID": "courses.html",
@@ -53,5 +19,39 @@
     "title": "Courses",
     "section": "",
     "text": "Here are some courses I have taken at UBC:\n\nSTAT545A/B"
+  },
+  {
+    "objectID": "additionalpages/crocheting.html",
+    "href": "additionalpages/crocheting.html",
+    "title": "Crocheting",
+    "section": "",
+    "text": "This is my crocheting page!",
+    "crumbs": [
+      "Crocheting"
+    ]
+  },
+  {
+    "objectID": "additionalpages/foresttime.html",
+    "href": "additionalpages/foresttime.html",
+    "title": "Forest Time",
+    "section": "",
+    "text": "This is my Forest Time page!",
+    "crumbs": [
+      "Forest Time"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Grace Gould",
+    "section": "",
+    "text": "Degree\nDates\n\n\n\n\nMaster of Applied Science in Mechanical Engineering\nSeptember 2026 - Present\n\n\nBachelor of Applied Science in Biomedical Engineering\nSeptember 2019 - April 2025\n\n\nCertificate in Health Care Assistant\nSeptember 2018 - March 2019"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Grace Gould",
+    "section": "",
+    "text": "Degree\nDates\n\n\n\n\nMaster of Applied Science in Mechanical Engineering\nSeptember 2026 - Present\n\n\nBachelor of Applied Science in Biomedical Engineering\nSeptember 2019 - April 2025\n\n\nCertificate in Health Care Assistant\nSeptember 2018 - March 2019"
   }
 ]
